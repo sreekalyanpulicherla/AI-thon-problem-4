@@ -1,0 +1,49 @@
+.App {
+  text-align: center;
+}
+
+.App h1 {
+  color: #333;
+}
+
+.dashboard, .form, .alerts {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.expense-list, .goal-list {
+  list-style: none;
+  padding: 0;
+}
+
+.expense-item, .goal-item {
+  background: #f9f9f9;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, button {
+  margin: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
